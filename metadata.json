@@ -1,0 +1,6 @@
+{
+  "name": "Kurgu Arayüz Örnekleri",
+  "description": "Sıfırdan geliştirilecek video düzenleme stüdyosu için dört farklı etkileşimli arayüz konsepti ve marka adı önizleme aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
